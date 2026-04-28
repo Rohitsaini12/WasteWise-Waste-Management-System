@@ -348,8 +348,8 @@ This project is licensed under the ISC License.
 
 ## 👨‍💻 Author
 
-**Priyanshu Gupta**  
-GitHub: [@psgupta712](https://github.com/psgupta712)
+**Rohit**  
+GitHub: [@Rohitsaini12](https://github.com/Rohitsaini12)
 
 ---
 
